@@ -1,7 +1,7 @@
 {
-  "_note": "Trusted sources the updater reads. Add or remove feeds here. A feed that fails is skipped; the rest still run.",
+  "_note": "Trusted sources the updater reads. Add or remove feeds here. A feed that fails is skipped; the rest still run. all_scams: true keeps every item from that feed when AI summaries are off; other feeds keep only items that mention scams or fraud.",
   "sources": [
-    {"name": "FTC Consumer Alerts", "url": "https://consumer.ftc.gov/blog/gd-rss.xml", "trust": "official"},
+    {"name": "FTC Consumer Alerts", "url": "https://consumer.ftc.gov/blog/gd-rss.xml", "trust": "official", "all_scams": true},
     {"name": "FBI IC3", "url": "https://www.ic3.gov/PSA/RSS", "trust": "official"},
     {"name": "CISA", "url": "https://www.cisa.gov/news.xml", "trust": "official"},
     {"name": "CFPB", "url": "https://www.consumerfinance.gov/about-us/blog/feed/", "trust": "official"},

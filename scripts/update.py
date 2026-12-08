@@ -183,6 +183,22 @@ def guess_category(text: str) -> str:
     return "Other"
 
 
+SCAM_WORDS = [
+    "scam", "fraud", "phishing", "smishing", "imperson", "fake", "con artist", "swindl",
+    "extort", "sextortion", "ransom", "steal your", "stole", "identity theft", "gift card",
+    "wire money", "romance", "robocall", "too good to be true", "pig butchering", "spoof",
+]
+
+
+def looks_like_scam_alert(item: dict, source: dict) -> bool:
+    """Without AI, keep an item only if it clearly talks about a scam.
+    Sources marked "all_scams": true in sources.json skip this check."""
+    if source.get("all_scams"):
+        return True
+    text = (item["title"] + " " + item["excerpt"]).lower()
+    return any(w in text for w in SCAM_WORDS)
+
+
 def write_without_ai(item: dict) -> dict:
     text = item["excerpt"] or item["title"]
     summary = text if len(text) <= 400 else text[:400].rsplit(" ", 1)[0] + "…"
@@ -265,7 +281,7 @@ def main() -> int:
 
         client = anthropic.Anthropic()
     else:
-        print("::warning::ANTHROPIC_API_KEY is not set, so posts use the source's own text.")
+        print("ANTHROPIC_API_KEY is not set, so posts use each source's own headline and excerpt.")
 
     cutoff = now_utc() - timedelta(days=LOOKBACK_DAYS)
     health = []
@@ -290,6 +306,8 @@ def main() -> int:
                 continue
             run_ids.add(item_id)
             run_titles.add(title_key)
+            if not client and not looks_like_scam_alert(item, source):
+                continue
             item["id"] = item_id
             item["source"] = source["name"]
             fresh.append(item)
