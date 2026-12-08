@@ -17,6 +17,11 @@
       </a>
       <p class="tagline">New scams from trusted sources, explained in plain English.</p>
       <p class="updated" id="updated"></p>
+      <nav class="nav" aria-label="Site">
+        <a href="./" aria-current="page">Latest alerts</a>
+        <a href="stories.html">Community stories</a>
+        <a href="help.html">Got scammed? Get help</a>
+      </nav>
     </div>
   </header>
 
@@ -34,9 +39,21 @@
       <div class="chips" id="chips" role="group" aria-label="Categories"></div>
     </section>
 
+    <p class="single" id="single" hidden><a href="./">&larr; Show all alerts</a></p>
     <p class="count" id="count" aria-live="polite"></p>
     <ol class="feed" id="feed"></ol>
     <div class="more"><button id="more" type="button" hidden>Show more</button></div>
+
+    <aside class="digest" data-needs="buttondownUser" hidden>
+      <h2>Get the week's scams in your inbox</h2>
+      <p>One short email every week with the newest scams to watch for. No spam, unsubscribe anytime.</p>
+      <form class="digest-form" method="post" target="_blank">
+        <label class="visually-hidden" for="digest-email">Email address</label>
+        <input id="digest-email" type="email" name="email" placeholder="you@example.com" required>
+        <input type="hidden" name="tag" value="weekly-digest">
+        <button type="submit">Subscribe</button>
+      </form>
+    </aside>
   </main>
 
   <footer class="site-footer">
@@ -46,6 +63,8 @@
     </div>
   </footer>
 
+  <script src="assets/config.js"></script>
+  <script src="assets/common.js"></script>
   <script src="assets/app.js"></script>
 </body>
 </html>

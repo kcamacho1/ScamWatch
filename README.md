@@ -38,3 +38,19 @@ pip install -r requirements.txt
 ANTHROPIC_API_KEY=... python scripts/update.py
 python -m http.server   # then open http://localhost:8000
 ```
+
+## Community features
+
+Settings for these live in `assets/config.js`. Anything left empty is hidden on the site.
+
+- **"I got this too"**: counts are kept by the free [Abacus](https://abacus.jasoncameron.dev) counter service. Works out of the box.
+- **"Protect your family" sharing**: uses the phone's share sheet, or text, email, WhatsApp, Facebook and copy-link buttons. Each alert has its own link (`#post=<id>`).
+- **Help page** (`help.html`): what to do after a scam, where to report it, and support lines.
+- **Comments**: [giscus](https://giscus.app) stores comments as GitHub Discussions in this repo. Turn on Discussions, install the giscus app, make an "Alerts" category, and paste its `categoryId` into `config.js`.
+- **Community stories** (`stories.html`): visitors fill in a Google Form. Stories show up only after you approve them:
+  1. Make a Google Form with a "Story" question (plus optional "Title", "Name to show", "Type of scam").
+  2. In the responses sheet, add a column called `Approved`.
+  3. Add a second tab called `Published` with `=FILTER(Form_Responses_1!A:E, Form_Responses_1!F:F="yes")` (adjust the columns so contact details are left out), and copy the header row above it.
+  4. File → Share → Publish to web → choose the `Published` tab and CSV. Save that link as the repository variable `STORIES_CSV_URL`.
+  5. Put the form's share link in `storyFormUrl` in `config.js`. Type `yes` in the Approved column to publish a story within 3 hours.
+- **Weekly email digest**: a signup box on the home page sends subscribers to [Buttondown](https://buttondown.com) (free up to 100 subscribers). Put your Buttondown username in `buttondownUser`, and add your Buttondown API key as the secret `BUTTONDOWN_API_KEY`. Every Monday morning `.github/workflows/weekly-digest.yml` emails that week's alerts. Weeks with no new alerts are skipped.

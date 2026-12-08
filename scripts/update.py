@@ -265,6 +265,59 @@ def write_rss(posts: list[dict]) -> None:
     )
 
 
+# ---------- community stories ----------
+
+STORIES_FILE = DATA / "stories.json"
+
+
+def update_stories() -> None:
+    """Copy approved stories from the published Google Sheet tab (CSV) into data/stories.json.
+    Only rows on that tab are published, so unapproved stories and contact details never reach the site."""
+    import csv
+    import io
+
+    url = os.environ.get("STORIES_CSV_URL", "").strip()
+    if not url:
+        return
+    try:
+        resp = requests.get(url, timeout=30, headers={"User-Agent": USER_AGENT})
+        resp.raise_for_status()
+        rows = list(csv.DictReader(io.StringIO(resp.content.decode("utf-8-sig"))))
+    except Exception as exc:
+        print(f"::warning::Could not read approved stories: {exc}")
+        return
+
+    def pick(row: dict, *words: str) -> str:
+        for key, value in row.items():
+            if key and any(w in key.lower() for w in words):
+                return (value or "").strip()
+        return ""
+
+    stories = []
+    for row in rows:
+        story = pick(row, "story", "what happened")
+        if not story:
+            continue
+        when = pick(row, "timestamp", "date")
+        try:
+            when_iso = datetime.strptime(when, "%m/%d/%Y %H:%M:%S").replace(tzinfo=timezone.utc).isoformat()
+        except ValueError:
+            when_iso = now_utc().isoformat()
+        stories.append(
+            {
+                "id": hashlib.sha1((when + story[:200]).encode()).hexdigest()[:12],
+                "title": pick(row, "title", "headline")[:120],
+                "story": story[:4000],
+                "name": pick(row, "name", "signed")[:60] or "Anonymous",
+                "type": pick(row, "type", "kind", "category")[:60],
+                "date": when_iso,
+            }
+        )
+    stories.sort(key=lambda x: x["date"], reverse=True)
+    save_json(STORIES_FILE, stories)
+    print(f"Published {len(stories)} approved stories.")
+
+
 # ---------- main ----------
 
 def main() -> int:
@@ -359,6 +412,7 @@ def main() -> int:
         },
     )
     write_rss(posts)
+    update_stories()
     print(f"Added {added} posts, skipped {skipped} non-scam items, {ai_errors} errors.")
 
     if not any(h["ok"] for h in health):
