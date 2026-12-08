@@ -1,0 +1,12 @@
+{
+  "_note": "Trusted sources the updater reads. Add or remove feeds here. A feed that fails is skipped; the rest still run.",
+  "sources": [
+    {"name": "FTC Consumer Alerts", "url": "https://consumer.ftc.gov/blog/gd-rss.xml", "trust": "official"},
+    {"name": "FBI IC3", "url": "https://www.ic3.gov/PSA/RSS", "trust": "official"},
+    {"name": "CISA", "url": "https://www.cisa.gov/news.xml", "trust": "official"},
+    {"name": "CFPB", "url": "https://www.consumerfinance.gov/about-us/blog/feed/", "trust": "official"},
+    {"name": "Bitdefender Scam Alerts", "url": "https://www.bitdefender.com/nuxt/api/en-us/rss/hotforsecurity/scam/", "trust": "security"},
+    {"name": "Malwarebytes Labs", "url": "https://www.malwarebytes.com/blog/feed/index.xml", "trust": "security"},
+    {"name": "Krebs on Security", "url": "https://krebsonsecurity.com/feed/", "trust": "security"}
+  ]
+}

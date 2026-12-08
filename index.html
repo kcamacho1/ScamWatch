@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Scam Watch: the latest scams, in plain English</title>
+  <meta name="description" content="Scam Watch tracks new scams reported by the FTC, FBI and other trusted sources and explains how to spot them.">
+  <link rel="alternate" type="application/rss+xml" title="Scam Watch" href="feed.xml">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="masthead">
+    <div class="wrap">
+      <a class="brand" href="./">
+        <span class="brand-mark" aria-hidden="true">!</span>
+        <span>Scam Watch</span>
+      </a>
+      <p class="tagline">New scams from trusted sources, explained in plain English.</p>
+      <p class="updated" id="updated"></p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="controls" aria-label="Find alerts">
+      <div class="search-row">
+        <label class="visually-hidden" for="search">Search alerts</label>
+        <input id="search" type="search" placeholder="Search scams, e.g. toll text, gift card, Medicare" autocomplete="off">
+        <label class="visually-hidden" for="sort">Sort</label>
+        <select id="sort">
+          <option value="newest">Newest first</option>
+          <option value="oldest">Oldest first</option>
+        </select>
+      </div>
+      <div class="chips" id="chips" role="group" aria-label="Categories"></div>
+    </section>
+
+    <p class="count" id="count" aria-live="polite"></p>
+    <ol class="feed" id="feed"></ol>
+    <div class="more"><button id="more" type="button" hidden>Show more</button></div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p><strong>Think you've been scammed?</strong> Report it to the FTC at <a href="https://reportfraud.ftc.gov/">ReportFraud.ftc.gov</a> and, for online crimes, to the FBI at <a href="https://www.ic3.gov/">ic3.gov</a>.</p>
+      <p class="fine">Scam Watch summarizes public alerts automatically and always links to the original source. Summaries are written with AI and can contain mistakes, so check the source before acting. <a href="feed.xml">RSS feed</a></p>
+    </div>
+  </footer>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>
