@@ -1,5 +1,41 @@
 [
   {
+    "id": "a9c64d2dce4fc386",
+    "title": "Gifting a device to a kid this holiday season? Make online safety part of the gift",
+    "summary": "By BCP Staff If a phone, tablet, or online gaming device is at the top of your kid’s wish list this season, consider making online safety part of the gift, too. Depending on your child’s age, consider starting conversations about the basics: how the internet can be a great place to learn and have fun, but not everyone online is who they say they are. Then steer the conversation towards your…",
+    "category": "Shopping & delivery",
+    "red_flags": [],
+    "what_to_do": [],
+    "source": "FTC Consumer Alerts",
+    "source_url": "https://consumer.ftc.gov/consumer-alerts/2026/11/gifting-device-kid-holiday-season-make-online-safety-part-gift",
+    "published": "2026-12-09T03:43:40.457806+00:00",
+    "added": "2026-12-09T03:43:40.457810+00:00"
+  },
+  {
+    "id": "96aabbab5b4c0ef0",
+    "title": "Family Dollar shoppers: You may be eligible to receive money",
+    "summary": "By BCP Staff When you shop, every dollar counts. So it matters when a store charges you more than the advertised price. That’s what the FTC claims Family Dollar did to its customers. Read more >",
+    "category": "Other",
+    "red_flags": [],
+    "what_to_do": [],
+    "source": "FTC Consumer Alerts",
+    "source_url": "https://consumer.ftc.gov/consumer-alerts/2026/12/family-dollar-shoppers-you-may-be-eligible-receive-money",
+    "published": "2026-12-09T03:43:40.457766+00:00",
+    "added": "2026-12-09T03:43:40.457777+00:00"
+  },
+  {
+    "id": "095ab3f13902d066",
+    "title": "DoorDash customers’ and drivers’ details stolen in AI-assisted attack",
+    "summary": "Some reports claim data linked the breach could include up to 274 million email addresses. Here's what to watch out for.",
+    "category": "Identity theft & data breaches",
+    "red_flags": [],
+    "what_to_do": [],
+    "source": "Malwarebytes Labs",
+    "source_url": "https://www.malwarebytes.com/blog/data-breaches/2026/12/doordash-customers-and-drivers-details-stolen-in-ai-assisted-attack",
+    "published": "2026-12-08T11:30:11+00:00",
+    "added": "2026-12-09T03:43:40.457832+00:00"
+  },
+  {
     "id": "57736b18ad17dcce",
     "title": "Deepfake scam decision tree and family safe-word planner",
     "summary": "Scammers can fake a loved one's voice or video. This guide walks through how to check an urgent request that seems to come from family, and how to set up a family safe word.",
@@ -48,6 +84,18 @@
     "added": "2026-12-08T17:26:23.313896+00:00"
   },
   {
+    "id": "fabce818fe185f63",
+    "title": "Bitdefender wins its second Platinum award for scam protection from Artifact Security",
+    "summary": "Bitdefender has earned its second Platinum award from independent testing lab Artifact Security, scoring 98% overall in its H2 2026 scam and phishing evaluation. The lab tested Bitdefender Premium Security and Scamio Pro against threats ranging from QR-code phishing emails to fake tech support alerts. None of the 95 malicious scenarios led to a compromise in testing. Key points * Bitdefender…",
+    "category": "Impersonation",
+    "red_flags": [],
+    "what_to_do": [],
+    "source": "Bitdefender Scam Alerts",
+    "source_url": "https://www.bitdefender.com/en-us/blog/hotforsecurity/bitdefender-platinum-scam-protection-h2-2026",
+    "published": "2026-12-04T14:39:03+00:00",
+    "added": "2026-12-09T03:43:40.457862+00:00"
+  },
+  {
     "id": "754b15bb44be0ee3",
     "title": "Explicit photo scams: fake payments, stolen money and blackmail",
     "summary": "Strangers offering money for explicit photos may be trying to steal cash, take over accounts, or collect material for blackmail. A big upfront payment promise is a clear warning sign.",
@@ -70,6 +118,18 @@
     "source_url": "https://consumer.ftc.gov/consumer-alerts/2026/12/home-warranty-letter-may-not-be-what-it-seems",
     "published": "2026-12-03T14:42:00+00:00",
     "added": "2026-12-08T17:26:23.313896+00:00"
+  },
+  {
+    "id": "2f0852524c24bba5",
+    "title": "Payment method risk calculator to help you pay safely",
+    "summary": "Not all payment methods offer the same protection when a transaction turns out to be fraudulent. Our payment method risk calculator helps you assess how difficult it could be to recover your money, identify suspicious payment requests and choose a safer way to pay before committing to a transaction.",
+    "category": "Other",
+    "red_flags": [],
+    "what_to_do": [],
+    "source": "Bitdefender Scam Alerts",
+    "source_url": "https://www.bitdefender.com/en-us/blog/hotforsecurity/payment-method-risk-calculator",
+    "published": "2026-12-03T09:59:32+00:00",
+    "added": "2026-12-09T03:43:40.457884+00:00"
   },
   {
     "id": "1c74ca5bbae8cca3",
@@ -130,6 +190,18 @@
     "source_url": "https://www.bitdefender.com/en-us/blog/hotforsecurity/someone-accidentally-sent-you-apple-cash-scam",
     "published": "2026-11-27T15:27:08+00:00",
     "added": "2026-12-08T17:26:23.313896+00:00"
+  },
+  {
+    "id": "456ca8876ddf901e",
+    "title": "From scam texts to fake shops, AV-Comparatives tests Bitdefender’s scam protection",
+    "summary": "In its first review of Bitdefender’s AI-powered scam protection, Austrian testing lab AV-Comparatives examined how our defenses handle everything from suspicious texts to fake shops and remote-access scams. Key points * In its first dedicated review of Bitdefender’s scam protection, AV-Comparatives found several layers of defense against everyday threats, from scam texts and calls to fake shops *…",
+    "category": "Impersonation",
+    "red_flags": [],
+    "what_to_do": [],
+    "source": "Bitdefender Scam Alerts",
+    "source_url": "https://www.bitdefender.com/en-us/blog/hotforsecurity/av-comparatives-bitdefender-scam-protection-pro-review",
+    "published": "2026-11-27T13:26:26+00:00",
+    "added": "2026-12-09T03:43:40.457913+00:00"
   },
   {
     "id": "cdc51adc75f39437",
@@ -204,6 +276,30 @@
     "added": "2026-12-08T17:26:23.313896+00:00"
   },
   {
+    "id": "3bb5483ca685eaca",
+    "title": "US Homeland Security launches center to disrupt scam networks and stop payments",
+    "summary": "The new unit will help investigators and companies share information to warn victims and interrupt scams before criminals move their money. The U.S. Homeland Security Task Force has launched a center to help disrupt scams, cybercrime and sextortion schemes targeting Americans. The Threat Disruption Center will give investigators tools to sort victim complaints and map the criminal networks behind…",
+    "category": "Romance & social",
+    "red_flags": [],
+    "what_to_do": [],
+    "source": "Bitdefender Scam Alerts",
+    "source_url": "https://www.bitdefender.com/en-us/blog/hotforsecurity/us-threat-disruption-center-scam-networks",
+    "published": "2026-11-23T09:51:10+00:00",
+    "added": "2026-12-09T03:43:40.457928+00:00"
+  },
+  {
+    "id": "93138fbb4db250e2",
+    "title": "CTO of ‘RansomwareHelp’ Indicted for Wire Fraud",
+    "summary": "The chief technology officer and co-founder of ransomwarehelp.com, a six year old Florida business that claimed to use \"advanced cryptographic tools\" to restore data locked by ransomware, has been charged with wire fraud after an FBI sting operation found the company was simply paying the attackers for a decryption key and charging victims a markup for work that was never performed.",
+    "category": "Investment & crypto",
+    "red_flags": [],
+    "what_to_do": [],
+    "source": "Krebs on Security",
+    "source_url": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/",
+    "published": "2026-11-21T00:36:39+00:00",
+    "added": "2026-12-09T03:43:40.457938+00:00"
+  },
+  {
     "id": "c1dd3ca813771fd9",
     "title": "How to avoid holiday shopping scams in your search results",
     "summary": "Searching for hard-to-find gifts can lead you to scam sites. The safest way to shop is to go directly to a company's own website.",
@@ -262,5 +358,17 @@
     "source_url": "https://consumer.ftc.gov/consumer-alerts/2026/11/three-new-tactics-scammers-use-go-after-va-benefits",
     "published": "2026-11-16T14:31:00+00:00",
     "added": "2026-12-08T17:26:23.313896+00:00"
+  },
+  {
+    "id": "8cdc4a0f74c83bb2",
+    "title": "Who Runs the Ransomware Group Qilin?",
+    "summary": "The cybercrime group Qilin has emerged as the world's most active ransomware affiliate program, claiming at least 365 victim organizations in the past three months alone. But even top Russian hackers make operational security mistakes, and the administrator of Qilin has made a few key missteps over the last decade that all point to a 36-year-old man living in St. Petersburg, Russia.",
+    "category": "Other",
+    "red_flags": [],
+    "what_to_do": [],
+    "source": "Krebs on Security",
+    "source_url": "https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin/",
+    "published": "2026-11-11T18:06:01+00:00",
+    "added": "2026-12-09T03:43:40.457962+00:00"
   }
 ]

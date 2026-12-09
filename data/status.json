@@ -1,0 +1,44 @@
+{
+  "last_run": "2026-12-09T03:43:40.458751+00:00",
+  "added": 9,
+  "skipped_not_scams": 0,
+  "errors": 0,
+  "ai_summaries": false,
+  "sources": [
+    {
+      "name": "FTC Consumer Alerts",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "name": "FBI IC3",
+      "ok": true,
+      "items": 5
+    },
+    {
+      "name": "CISA",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "name": "CFPB",
+      "ok": false,
+      "error": "feed returned no entries"
+    },
+    {
+      "name": "Bitdefender Scam Alerts",
+      "ok": true,
+      "items": 15
+    },
+    {
+      "name": "Malwarebytes Labs",
+      "ok": true,
+      "items": 20
+    },
+    {
+      "name": "Krebs on Security",
+      "ok": true,
+      "items": 10
+    }
+  ]
+}
