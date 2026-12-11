@@ -1,5 +1,41 @@
 [
   {
+    "id": "fb4539fee20d38d6",
+    "title": "Nestlé confirms hackers accessed employee, consumer, and partner data",
+    "summary": "Two hacking groups claim they stole Nestlé data, and one is demanding $80 million. Here’s what we know.",
+    "category": "Other",
+    "red_flags": [],
+    "what_to_do": [],
+    "source": "Malwarebytes Labs",
+    "source_url": "https://www.malwarebytes.com/blog/data-breaches/2026/12/nestle-confirms-hackers-access-employee-consumer-and-partner-data",
+    "published": "2026-12-11T16:07:06+00:00",
+    "added": "2026-12-11T23:22:54.571702+00:00"
+  },
+  {
+    "id": "77860585ce8f8e67",
+    "title": "Scam Alert: Fake AI GPU Investment Email Promises More Than $1,200 on Day One",
+    "summary": "Bitdefender Antispam Lab is warning of an active email scam campaign that promises people easy income from AI computing. The emails claim that recipients can earn more than $1,200 on their first day by purchasing a GPU server and renting its computing power to AI companies. Key takeaways * The scam emails claim recipients can earn $43.08 an hour from a single GPU device and show a supposed…",
+    "category": "Investment & crypto",
+    "red_flags": [],
+    "what_to_do": [],
+    "source": "Bitdefender Scam Alerts",
+    "source_url": "https://www.bitdefender.com/en-us/blog/hotforsecurity/gpu-mining-scam-ai-computing",
+    "published": "2026-12-11T14:01:00+00:00",
+    "added": "2026-12-11T23:22:54.571718+00:00"
+  },
+  {
+    "id": "d11c0e95e7f40d51",
+    "title": "The Holiday Delivery Scam Playbook",
+    "summary": "Picture this: it's the second week of December, three gift orders are in transit, a half-wrapped present is on the sofa, and your phone pings: \"Your package can't be delivered.\" Of course you tap it—you were expecting a package. That’s exactly why the scam works. Fake delivery texts and emails were the most-reported text scam in the US in 2024, and they peak when doorsteps are busiest. This…",
+    "category": "Shopping & delivery",
+    "red_flags": [],
+    "what_to_do": [],
+    "source": "Bitdefender Scam Alerts",
+    "source_url": "https://www.bitdefender.com/en-us/blog/hotforsecurity/the-holiday-delivery-scam-playbook",
+    "published": "2026-12-11T11:09:05+00:00",
+    "added": "2026-12-11T23:22:54.571736+00:00"
+  },
+  {
     "id": "44f91159e5aa5867",
     "title": "Looking for seasonal work? Steer clear of job scams",
     "summary": "By BCP Staff With the holidays coming up, there are more opportunities for seasonal work. You may see temporary work postings on job websites and social media, but unfortunately, some of those are scams. Here’s how these scams work, along with ways to help you spot and avoid them. Read more >",
