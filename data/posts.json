@@ -1,5 +1,65 @@
 [
   {
+    "id": "50f2e56051bf8ade",
+    "title": "Avoiding work-from-home scams this holiday season",
+    "summary": "By BCP Staff Bringing in more money can help any time of year, but especially during and right after the holidays. It might be tempting to respond to a random text, email, messenger app, or social media message offering you a remote gig. Unfortunately, some of those jobs are fake and the “employers” are really scammers looking to line their own pockets. Here’s how to spot and avoid a work-at-home…",
+    "category": "Romance & social",
+    "red_flags": [],
+    "what_to_do": [],
+    "source": "FTC Consumer Alerts",
+    "source_url": "https://consumer.ftc.gov/consumer-alerts/2026/12/avoiding-work-home-scams-holiday-season",
+    "published": "2026-12-15T11:59:41.055214+00:00",
+    "added": "2026-12-15T11:59:41.055222+00:00"
+  },
+  {
+    "id": "25682e2b8c4d9611",
+    "title": "EVE Online breach exposes players’ real names",
+    "summary": "Stolen EVE Online data links characters to players’ emails and sometimes their real names and dates of birth.",
+    "category": "Identity theft & data breaches",
+    "red_flags": [],
+    "what_to_do": [],
+    "source": "Malwarebytes Labs",
+    "source_url": "https://www.malwarebytes.com/blog/privacy/2026/12/eve-online-breach-exposes-players-real-names",
+    "published": "2026-12-15T10:32:54+00:00",
+    "added": "2026-12-15T11:59:41.055249+00:00"
+  },
+  {
+    "id": "ca2667701785955f",
+    "title": "Crypto scam evidence checklist and how to build an incident pack",
+    "summary": "A crypto scam evidence checklist helps you preserve the records investigators need before fraudulent websites, accounts and messages disappear. Learn which transaction details to capture, how to protect your remaining funds and how to organize a report without exposing your wallet secrets.",
+    "category": "Investment & crypto",
+    "red_flags": [],
+    "what_to_do": [],
+    "source": "Bitdefender Scam Alerts",
+    "source_url": "https://www.bitdefender.com/en-us/blog/hotforsecurity/crypto-scam-evidence-checklist",
+    "published": "2026-12-15T10:17:12+00:00",
+    "added": "2026-12-15T11:59:41.055260+00:00"
+  },
+  {
+    "id": "3739b82a48336aec",
+    "title": "Gift card outages leave some families unable to pay for groceries",
+    "summary": "Three gift card providers in Europe reported security incidents. One outage even shut down Red Cross grocery cards for days.",
+    "category": "Shopping & delivery",
+    "red_flags": [],
+    "what_to_do": [],
+    "source": "Malwarebytes Labs",
+    "source_url": "https://www.malwarebytes.com/blog/news/2026/12/gift-card-outages-leave-some-families-unable-to-pay-for-groceries",
+    "published": "2026-12-14T14:55:24+00:00",
+    "added": "2026-12-15T11:59:41.055274+00:00"
+  },
+  {
+    "id": "43b83f1c128529b5",
+    "title": "Real Estate Fraud: How It Happens and How to Avoid It",
+    "summary": "Real estate fraud reaches anyone with money or a deed in play, which makes it a wider problem than the mortgage fraud committed on loan applications. Buyers lose closing funds to fake payment instructions, owners of vacant land lose parcels to forged deeds, sellers lose proceeds to fake payoff letters, and renters lose deposits to listings for homes that were never available. The FBI’s Internet…",
+    "category": "Other",
+    "red_flags": [],
+    "what_to_do": [],
+    "source": "Bitdefender Scam Alerts",
+    "source_url": "https://www.bitdefender.com/en-us/blog/hotforsecurity/real-estate-fraud",
+    "published": "2026-12-14T14:41:14+00:00",
+    "added": "2026-12-15T11:59:41.055310+00:00"
+  },
+  {
     "id": "fb4539fee20d38d6",
     "title": "Nestlé confirms hackers accessed employee, consumer, and partner data",
     "summary": "Two hacking groups claim they stole Nestlé data, and one is demanding $80 million. Here’s what we know.",
