@@ -1,5 +1,41 @@
 [
   {
+    "id": "a763161b979a82d4",
+    "title": "Scammers are planning a wave of fake bank calls this Christmas",
+    "summary": "Even if caller ID shows your bank’s name and real phone number, it could be a scam. Experts are warning of a wave of fake bank calls this Christmas.",
+    "category": "Phone & robocalls",
+    "red_flags": [],
+    "what_to_do": [],
+    "source": "Malwarebytes Labs",
+    "source_url": "https://www.malwarebytes.com/blog/scams/2026/12/scammers-are-planning-a-wave-of-fake-bank-calls-this-christmas",
+    "published": "2026-12-17T12:40:14+00:00",
+    "added": "2026-12-17T12:56:41.773980+00:00"
+  },
+  {
+    "id": "71069232b5ad7073",
+    "title": "WhatsApp scammers exploit stolen Hostelworld booking details",
+    "summary": "Following a data breach at Hostelworld, affected customers report receiving scam WhatsApp messages containing their booking details.",
+    "category": "Identity theft & data breaches",
+    "red_flags": [],
+    "what_to_do": [],
+    "source": "Malwarebytes Labs",
+    "source_url": "https://www.malwarebytes.com/blog/data-breaches/2026/12/whatsapp-scammers-exploit-stolen-hostelworld-booking-details",
+    "published": "2026-12-17T11:51:00+00:00",
+    "added": "2026-12-17T12:56:41.774008+00:00"
+  },
+  {
+    "id": "a39d8acc9e29341a",
+    "title": "Inside the AI deepfake tool that turns your photos into nudes",
+    "summary": "Scammers and extortionists are using AI tools on the dark web to create fake nudes and pornographic videos from a single photo.",
+    "category": "Other",
+    "red_flags": [],
+    "what_to_do": [],
+    "source": "Malwarebytes Labs",
+    "source_url": "https://www.malwarebytes.com/blog/threat-intel/2026/12/inside-the-ai-deepfake-tool-that-turns-your-photos-into-nudes",
+    "published": "2026-12-17T09:25:03+00:00",
+    "added": "2026-12-17T12:56:41.774028+00:00"
+  },
+  {
     "id": "90288d400f8bc827",
     "title": "FTC alleges Klarna made misleading claims about buyer protection",
     "summary": "By BCP Staff If a company tells you that your purchase is protected you’re going to think your purchase is protected. But what if something goes wrong with your purchase and the promise was false? That’s at the center of the FTC’s recent lawsuit against Klarna, a major provider of “buy now, pay later” plans. To settle the FTC’s charge that Klarna failed to deliver on its buyer protection…",
