@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ title }}</title>
+  <meta name="description" content="{{ description }}">
+  <meta name="theme-color" content="#12294a">
+{{ head }}
+  <link rel="icon" href="{{ root }}assets/favicon.svg" type="image/svg+xml">
+  <link rel="alternate" type="application/rss+xml" title="Scam Watch alerts" href="{{ root }}feed.xml">
+  <link rel="stylesheet" href="{{ root }}assets/style.css">
+</head>
+<body data-root="{{ root }}">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="wrap">
+      <a class="brand" href="{{ root }}./">
+        <span class="brand-mark" aria-hidden="true">!</span>
+        <span>Scam Watch</span>
+      </a>
+      <p class="tagline">New scams from trusted sources, explained in plain English.</p>
+      {{ updated }}
+      <nav class="nav" aria-label="Site">
+{{ nav }}
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap {{ main_class }}" id="main">
+{{ content }}
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p><strong>Think you've been scammed?</strong> Report it to the FTC at <a href="https://reportfraud.ftc.gov/">ReportFraud.ftc.gov</a> and, for online crimes, to the FBI at <a href="https://www.ic3.gov/">ic3.gov</a>. <a href="{{ root }}help.html">Here's what to do next.</a></p>
+      <nav class="footer-cats" aria-label="Scam types">
+        <h2>Scams by type</h2>
+        <ul>
+{{ footer_categories }}
+        </ul>
+      </nav>
+      <p class="fine">Scam Watch gathers public alerts automatically and always links to the original source. Check the source before acting on any alert. <a href="{{ root }}feed.xml">RSS feed</a> · <a href="{{ root }}alerts/">All alerts</a></p>
+    </div>
+  </footer>
+
+  <script src="{{ root }}assets/config.js"></script>
+  <script src="{{ root }}assets/common.js"></script>
+{{ scripts }}
+{{ analytics }}
+</body>
+</html>

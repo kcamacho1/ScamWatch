@@ -1,7 +1,8 @@
 """Scam Watch updater.
 
 Reads trusted feeds, finds new scam alerts, writes a plain-English post for each
-one with Claude, and saves everything to data/posts.json for the site to show.
+one with Claude, and saves everything to data/posts.json. scripts/build_site.py
+then turns that into the public pages, sitemap and RSS feed.
 
 Run by GitHub Actions on a schedule. Safe to run by hand too:
     ANTHROPIC_API_KEY=... python scripts/update.py
@@ -17,7 +18,6 @@ import os
 import re
 import sys
 from datetime import datetime, timedelta, timezone
-from email.utils import format_datetime
 from pathlib import Path
 from typing import Literal
 
@@ -26,15 +26,16 @@ import requests
 from bs4 import BeautifulSoup
 from pydantic import BaseModel, Field
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import sitelib  # noqa: E402
+
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 POSTS_FILE = DATA / "posts.json"
 STATE_FILE = DATA / "state.json"
 STATUS_FILE = DATA / "status.json"
-FEED_FILE = ROOT / "feed.xml"
 SOURCES_FILE = Path(__file__).resolve().parent / "sources.json"
 
-SITE_URL = os.environ.get("SITE_URL", "").rstrip("/")
 MODEL = os.environ.get("CLAUDE_MODEL") or "claude-opus-5-5"
 MAX_NEW_PER_RUN = int(os.environ.get("MAX_NEW_PER_RUN", "30"))
 MAX_PER_SOURCE = int(os.environ.get("MAX_PER_SOURCE", "10"))
@@ -42,28 +43,8 @@ LOOKBACK_DAYS = int(os.environ.get("LOOKBACK_DAYS", "30"))
 MAX_POSTS_KEPT = 2000
 USER_AGENT = "ScamWatchBot/1.0 (+public scam-awareness site)"
 
-CATEGORIES = [
-    "Phishing (email & text)",
-    "Phone & robocalls",
-    "Impersonation",
-    "Investment & crypto",
-    "Shopping & delivery",
-    "Jobs & money-making",
-    "Romance & social",
-    "Identity theft & data breaches",
-    "Other",
-]
-Category = Literal[
-    "Phishing (email & text)",
-    "Phone & robocalls",
-    "Impersonation",
-    "Investment & crypto",
-    "Shopping & delivery",
-    "Jobs & money-making",
-    "Romance & social",
-    "Identity theft & data breaches",
-    "Other",
-]
+CATEGORIES = sitelib.category_names()  # edit content/categories.json to change these
+Category = Literal[tuple(CATEGORIES)]
 
 
 class ScamPost(BaseModel):
@@ -163,16 +144,7 @@ def read_source(source: dict) -> list[dict]:
 
 # ---------- writing the post ----------
 
-KEYWORDS = [
-    ("Investment & crypto", ["crypto", "bitcoin", "investment", "trading", "pig butchering"]),
-    ("Romance & social", ["romance", "dating", "sextortion", "social media"]),
-    ("Jobs & money-making", ["job", "employment", "work-from-home", "task scam", "recruit"]),
-    ("Shopping & delivery", ["shopping", "delivery", "package", "online store", "ticket", "gift card", "holiday"]),
-    ("Phone & robocalls", ["robocall", "phone call", "caller", "voicemail"]),
-    ("Impersonation", ["imperson", "pretend", "posing as", "irs", "social security", "tech support", "government"]),
-    ("Identity theft & data breaches", ["identity", "breach", "data leak", "stolen data"]),
-    ("Phishing (email & text)", ["phishing", "smishing", "text message", "email", "toll"]),
-]
+KEYWORDS = sitelib.keyword_rules()
 
 
 def guess_category(text: str) -> str:
@@ -235,34 +207,6 @@ def write_with_ai(client, item: dict, source_name: str) -> dict | None:
     post["red_flags"] = post["red_flags"][:4]
     post["what_to_do"] = post["what_to_do"][:3]
     return post
-
-
-# ---------- site feed ----------
-
-def write_rss(posts: list[dict]) -> None:
-    link = SITE_URL or "https://example.com"
-    items = []
-    for p in posts[:50]:
-        pub = format_datetime(datetime.fromisoformat(p["published"]))
-        items.append(
-            "<item>"
-            f"<title>{html.escape(p['title'])}</title>"
-            f"<link>{html.escape(p['source_url'])}</link>"
-            f"<guid isPermaLink=\"false\">{p['id']}</guid>"
-            f"<pubDate>{pub}</pubDate>"
-            f"<category>{html.escape(p['category'])}</category>"
-            f"<description>{html.escape(p['summary'])}</description>"
-            "</item>"
-        )
-    FEED_FILE.write_text(
-        '<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel>'
-        "<title>Scam Watch</title>"
-        f"<link>{html.escape(link)}</link>"
-        "<description>The latest scam alerts from trusted sources, in plain English.</description>"
-        + "".join(items)
-        + "</channel></rss>\n",
-        encoding="utf-8",
-    )
 
 
 # ---------- community stories ----------
@@ -411,7 +355,6 @@ def main() -> int:
             "sources": health,
         },
     )
-    write_rss(posts)
     update_stories()
     print(f"Added {added} posts, skipped {skipped} non-scam items, {ai_errors} errors.")
 

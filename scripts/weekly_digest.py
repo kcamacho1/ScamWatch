@@ -14,8 +14,11 @@ from pathlib import Path
 
 import requests
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import sitelib  # noqa: E402
+
 ROOT = Path(__file__).resolve().parent.parent
-SITE_URL = os.environ.get("SITE_URL", "").rstrip("/")
+SITE_URL = sitelib.site_url()
 
 
 def main() -> int:
@@ -35,7 +38,7 @@ def main() -> int:
         "",
     ]
     for p in week[:15]:
-        link = f"{SITE_URL}/#post={p['id']}" if SITE_URL else p["source_url"]
+        link = sitelib.alert_url(p)
         lines += [f"## [{p['title']}]({link})", f"*{p['category']} · {p['source']}*", "", p["summary"], ""]
     if len(week) > 15:
         lines.append(f"[See all {len(week)} alerts on Scam Watch]({SITE_URL or p['source_url']})")

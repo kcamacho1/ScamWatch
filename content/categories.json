@@ -1,0 +1,168 @@
+{
+  "_note": "The one list of scam categories. The updater, the site and the category pages all read it. To add a category, add an entry here (keep \"Other\" last). 'keywords' sort alerts when AI summaries are off; the first category whose keyword matches wins, in the order listed under keyword_order. 'intro', 'red_flags' and 'tips' are the evergreen text on that category's page.",
+  "keyword_order": [
+    "Investment & crypto",
+    "Romance & social",
+    "Jobs & money-making",
+    "Shopping & delivery",
+    "Phone & robocalls",
+    "Impersonation",
+    "Identity theft & data breaches",
+    "Phishing (email & text)"
+  ],
+  "categories": [
+    {
+      "name": "Phishing (email & text)",
+      "slug": "phishing-email-text",
+      "seo_title": "Phishing and text message scams",
+      "intro": "Phishing scams use emails and text messages that look like they come from a bank, a delivery company, a toll road or a well-known brand. The goal is to get you to click a link, sign in on a fake page, or hand over a code or card number.",
+      "keywords": ["phishing", "smishing", "text message", "email", "toll"],
+      "red_flags": [
+        "A message says your account is locked, a payment failed or a package is stuck, and you must act now.",
+        "The link goes to a web address that is misspelled or not the company's real site.",
+        "You are asked for a password, a one-time code or your full card number."
+      ],
+      "tips": [
+        "Don't tap links in unexpected messages. Open the app or type the company's address yourself.",
+        "Never share a one-time code with anyone who contacts you.",
+        "Forward scam texts to 7726 (SPAM) and report phishing emails to your email provider."
+      ]
+    },
+    {
+      "name": "Phone & robocalls",
+      "slug": "phone-robocalls",
+      "seo_title": "Phone scams and robocalls",
+      "intro": "Phone scammers call or leave voicemails pretending to offer money, warn of a problem, or collect a debt. Caller ID can be faked, so a familiar name or local number proves nothing.",
+      "keywords": ["robocall", "phone call", "caller", "voicemail"],
+      "red_flags": [
+        "The caller says you have money waiting, or that you owe money and must pay today.",
+        "You are told to stay on the line, keep it secret, or press a number to speak to someone.",
+        "You are asked to pay with gift cards, crypto, a wire transfer or a payment app."
+      ],
+      "tips": [
+        "Hang up and call back using a number you look up yourself.",
+        "Let unknown numbers go to voicemail.",
+        "Report unwanted calls at DoNotCall.gov."
+      ]
+    },
+    {
+      "name": "Impersonation",
+      "slug": "impersonation",
+      "seo_title": "Impersonation scams (government, bank and tech support)",
+      "intro": "Impersonation scammers pretend to be someone you trust: a government agency, your bank, a tech support team, a police officer, or even a family member in trouble. They use that trust to rush you into paying or sharing information.",
+      "keywords": ["imperson", "pretend", "posing as", "irs", "social security", "tech support", "government"],
+      "red_flags": [
+        "Someone claiming to be from the government threatens arrest, fines or deportation.",
+        "A 'bank' or 'fraud department' tells you to move your money to keep it safe.",
+        "A pop-up or caller says your computer is infected and asks for remote access."
+      ],
+      "tips": [
+        "Government agencies don't demand payment by gift card, crypto or wire transfer.",
+        "Your bank will never ask you to move money to a 'safe account'.",
+        "Before acting, contact the agency or company directly using its official website or the number on your card."
+      ]
+    },
+    {
+      "name": "Investment & crypto",
+      "slug": "investment-crypto",
+      "seo_title": "Investment and crypto scams",
+      "intro": "Investment scams promise big, fast or guaranteed returns, often in cryptocurrency. Many start as a friendly message or a new online friend who shows off their profits and walks you through a trading app that is fake.",
+      "keywords": ["crypto", "bitcoin", "investment", "trading", "pig butchering"],
+      "red_flags": [
+        "Guaranteed returns or profits that sound too good to be true.",
+        "A new online contact coaches you to invest on a site or app you've never heard of.",
+        "You are asked to pay 'taxes' or 'fees' before you can withdraw your money."
+      ],
+      "tips": [
+        "Check whether a firm or advisor is registered before investing, using FINRA BrokerCheck or the SEC's Investor.gov.",
+        "Never invest because someone you only know online tells you to.",
+        "If a platform won't let you withdraw, stop sending money and report it to ic3.gov."
+      ]
+    },
+    {
+      "name": "Shopping & delivery",
+      "slug": "shopping-delivery",
+      "seo_title": "Online shopping and delivery scams",
+      "intro": "Shopping scams use fake stores, too-good-to-be-true deals, fake tickets and fake delivery notices. They spike around holidays and big events.",
+      "keywords": ["shopping", "delivery", "package", "online store", "ticket", "gift card", "holiday"],
+      "red_flags": [
+        "Prices far below what anyone else charges.",
+        "A store you found through a social media ad with no contact details or reviews elsewhere.",
+        "A seller who only takes gift cards, wire transfers, crypto or payment apps."
+      ],
+      "tips": [
+        "Pay with a credit card, which gives you the strongest protection if something goes wrong.",
+        "Search the store's name with the word 'scam' or 'reviews' before buying.",
+        "Track packages only through the carrier's own app or website."
+      ]
+    },
+    {
+      "name": "Jobs & money-making",
+      "slug": "jobs-money-making",
+      "seo_title": "Job scams and money-making scams",
+      "intro": "Job scams offer easy remote work, high pay for simple tasks, or a business opportunity. The catch comes later: you're asked to pay for training or equipment, or to deposit a check and send money back.",
+      "keywords": ["job", "employment", "work-from-home", "task scam", "recruit"],
+      "red_flags": [
+        "You're offered a job without an interview, often through a text or messaging app.",
+        "You must pay upfront for training, equipment or to 'unlock' earnings.",
+        "You're sent a check and asked to send part of the money to someone else."
+      ],
+      "tips": [
+        "Real employers don't ask you to pay to get a job.",
+        "Look up the company yourself and contact it through its official website.",
+        "Never re-send money from a check you were sent. The check can bounce days later."
+      ]
+    },
+    {
+      "name": "Romance & social",
+      "slug": "romance-social",
+      "seo_title": "Romance scams and social media scams",
+      "intro": "Romance and social media scammers build a relationship or a friendly connection online, then invent a reason they need money. Some threaten to share private photos unless they are paid.",
+      "keywords": ["romance", "dating", "sextortion", "social media"],
+      "red_flags": [
+        "Someone you've never met in person quickly professes strong feelings.",
+        "They always have a reason they can't video chat or meet.",
+        "They ask for money for an emergency, travel, or an investment."
+      ],
+      "tips": [
+        "Never send money or gifts to someone you've only met online.",
+        "Do a reverse image search on their profile photos.",
+        "If someone threatens to share private images, stop responding, save the messages and report it to the platform and to the FBI at ic3.gov."
+      ]
+    },
+    {
+      "name": "Identity theft & data breaches",
+      "slug": "identity-theft-data-breaches",
+      "seo_title": "Identity theft and data breach alerts",
+      "intro": "When a company is breached or your details leak, criminals may open accounts in your name, take over your existing accounts, or use what they know to make other scams more convincing.",
+      "keywords": ["identity", "breach", "data leak", "stolen data"],
+      "red_flags": [
+        "Bills, cards or accounts you don't recognize.",
+        "Messages that already know some of your personal details and ask for the rest.",
+        "Password reset emails or sign-in alerts you didn't request."
+      ],
+      "tips": [
+        "Freeze your credit for free with Equifax, Experian and TransUnion.",
+        "Use a different password for every account and turn on two-step login.",
+        "If someone is using your information, get a recovery plan at IdentityTheft.gov."
+      ]
+    },
+    {
+      "name": "Other",
+      "slug": "other-scams",
+      "seo_title": "Other scam and fraud alerts",
+      "intro": "Scam and fraud alerts that don't fit neatly into one category, from new tricks to warnings that cover several kinds of scams at once.",
+      "keywords": [],
+      "red_flags": [
+        "Pressure to act right now.",
+        "Requests to keep it secret from family or your bank.",
+        "Payment by gift card, crypto, wire transfer or payment app."
+      ],
+      "tips": [
+        "Slow down and talk it over with someone you trust.",
+        "Contact the company or agency directly using information you look up yourself.",
+        "Report scams at ReportFraud.ftc.gov."
+      ]
+    }
+  ]
+}

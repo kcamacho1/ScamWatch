@@ -1,0 +1,10 @@
+    <aside class="digest" data-needs="buttondownUser" hidden>
+      <h2>Get the week's scams in your inbox</h2>
+      <p>One short email every week with the newest scams to watch for. No spam, unsubscribe anytime.</p>
+      <form class="digest-form" method="post" target="_blank">
+        <label class="visually-hidden" for="digest-email-{{ form_id }}">Email address</label>
+        <input id="digest-email-{{ form_id }}" type="email" name="email" placeholder="you@example.com" required>
+        <input type="hidden" name="tag" value="weekly-digest">
+        <button type="submit">Subscribe</button>
+      </form>
+    </aside>

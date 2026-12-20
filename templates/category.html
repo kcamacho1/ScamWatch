@@ -1,0 +1,27 @@
+<!--
+{"scripts": ["actions.js"], "main_class": "page category-page"}
+-->
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="{{ root }}./">Latest alerts</a> <span aria-hidden="true">›</span> Scams by type</nav>
+    <h1>{{ heading }}</h1>
+    <p class="lede">{{ intro }}</p>
+    <div class="guide">
+      <section>
+        <h2>Red flags</h2>
+        <ul>
+{{ red_flags }}
+        </ul>
+      </section>
+      <section>
+        <h2>How to protect yourself</h2>
+        <ul>
+{{ tips }}
+        </ul>
+      </section>
+    </div>
+
+    <h2 class="section-h">Latest {{ name_lower }} alerts <span class="n">{{ count }}</span></h2>
+    <ol class="feed">
+{{ cards }}
+    </ol>
+
+{{ digest_box }}

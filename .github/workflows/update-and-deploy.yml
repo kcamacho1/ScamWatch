@@ -39,7 +39,7 @@ jobs:
         run: |
           git config user.name "scamwatch-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data feed.xml
+          git add data
           if git diff --cached --quiet; then
             echo "No changes."
           else
@@ -58,9 +58,16 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build pages, sitemap and RSS feed
+        env:
+          SITE_URL: ${{ vars.SITE_URL || format('https://{0}.github.io/{1}', github.repository_owner, github.event.repository.name) }}
+        run: python scripts/build_site.py
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: .
+          path: _site
       - id: deployment
         uses: actions/deploy-pages@v4
