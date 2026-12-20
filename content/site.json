@@ -1,0 +1,11 @@
+{
+  "_note": "Site-wide settings used by the page builder. Anything left empty is skipped. 'url' can also come from the SITE_URL repository variable, which wins when set.",
+  "name": "Scam Watch",
+  "tagline": "New scams from trusted sources, explained in plain English.",
+  "description": "Scam Watch tracks new scams reported by the FTC, FBI and other trusted sources and explains how to spot them in plain English.",
+  "url": "",
+  "custom_domain": "",
+  "google_site_verification": "",
+  "bing_site_verification": "",
+  "goatcounter": ""
+}

@@ -1,0 +1,12 @@
+      <li class="post" data-id="{{ id }}">
+        <div class="meta">
+          <a class="tag" href="{{ root }}{{ category_path }}">{{ category }}</a>
+          <time datetime="{{ published }}">{{ date }}</time>
+          <span>{{ source }}</span>
+        </div>
+        <h2><a href="{{ root }}{{ path }}" class="title-link">{{ title }}</a></h2>
+        <p class="summary">{{ summary }}</p>
+{{ details }}
+        <a class="source-link" href="{{ source_url }}" target="_blank" rel="noopener">Read the original alert from {{ source }} &rarr;</a>
+{{ actions }}
+      </li>

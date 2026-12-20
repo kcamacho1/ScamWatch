@@ -1,0 +1,30 @@
+<!--
+{"scripts": ["actions.js", "alert.js"], "main_class": "page alert-page"}
+-->
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="{{ root }}./">Latest alerts</a> <span aria-hidden="true">›</span>
+      <a href="{{ root }}{{ category_path }}">{{ category }}</a>
+    </nav>
+    <article class="post single-post" data-id="{{ id }}">
+      <div class="meta">
+        <a class="tag" href="{{ root }}{{ category_path }}">{{ category }}</a>
+        <time datetime="{{ published }}">{{ date }}</time>
+        <span>Source: {{ source }}</span>
+      </div>
+      <h1>{{ title }}</h1>
+      <p class="summary lede">{{ summary }}</p>
+{{ body_lists }}
+      <a class="source-link" href="{{ source_url }}" target="_blank" rel="noopener">Read the original alert from {{ source }} &rarr;</a>
+{{ actions }}
+    </article>
+    <script type="application/json" id="post-data">{{ post_json }}</script>
+
+    <section class="related" aria-labelledby="related-h">
+      <h2 id="related-h">More scams to watch for</h2>
+      <ul>
+{{ related }}
+      </ul>
+      <p><a href="{{ root }}{{ category_path }}">See all {{ category_lower }} alerts and how to spot them &rarr;</a></p>
+    </section>
+
+{{ digest_box }}
