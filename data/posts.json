@@ -1,5 +1,17 @@
 [
   {
+    "id": "cd45122365318c8a",
+    "title": "Fake Muse apps stole Facebook accounts, even with 2FA switched on",
+    "summary": "Five fake Meta Muse apps made it onto Apple's App Store, allowing attackers to take over Facebook accounts.",
+    "category": "Other",
+    "red_flags": [],
+    "what_to_do": [],
+    "source": "Malwarebytes Labs",
+    "source_url": "https://www.malwarebytes.com/blog/ai/2026/12/fake-muse-apps-stole-facebook-accounts-even-with-2fa-switched-on",
+    "published": "2026-12-21T16:14:28+00:00",
+    "added": "2026-12-21T22:36:37.584735+00:00"
+  },
+  {
     "id": "935f863a85f1c14e",
     "title": "A last-minute reminder about how to avoid holiday shopping scams online",
     "summary": "By BCP Staff As the holidays get closer, ads on social media can inspire you to make last-minute holiday purchases. But clicking the wrong ad and buying from a scam site can ruin your budget and your holiday cheer. Whether you’re on the road or at home for the holidays, here’s a reminder about how to steer clear of online shopping scams. Read more >",
