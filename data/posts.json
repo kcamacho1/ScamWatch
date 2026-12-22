@@ -1,5 +1,41 @@
 [
   {
+    "id": "b6df208cfd545903",
+    "title": "Take a pass on scammy passport websites",
+    "summary": "By BCP Staff Whether you’re renewing your passport or applying for the first time, you’re likely to start with a quick online search. But clicking the top search results could land you a long way from your desired destination — and into the hands of scammers. Here’s how to stay clear of sites that only pretend to be affiliated with the Department of State’s passport services. Read more >",
+    "category": "Impersonation",
+    "red_flags": [],
+    "what_to_do": [],
+    "source": "FTC Consumer Alerts",
+    "source_url": "https://consumer.ftc.gov/consumer-alerts/2026/12/take-pass-scammy-passport-websites",
+    "published": "2026-12-22T16:43:24.071401+00:00",
+    "added": "2026-12-22T16:43:24.071411+00:00"
+  },
+  {
+    "id": "6486a524bd760fae",
+    "title": "Coinbase customers’ stolen ID details could fuel identity fraud",
+    "summary": "A breach at identity verification provider AU10TIX exposed sensitive ID data belonging to Coinbase customers.",
+    "category": "Identity theft & data breaches",
+    "red_flags": [],
+    "what_to_do": [],
+    "source": "Malwarebytes Labs",
+    "source_url": "https://www.malwarebytes.com/blog/data-breaches/2026/12/coinbase-customers-stolen-id-details-could-fuel-identity-fraud",
+    "published": "2026-12-22T13:57:23+00:00",
+    "added": "2026-12-22T16:43:24.071429+00:00"
+  },
+  {
+    "id": "6b5eb54a56434980",
+    "title": "Investment scam checker for verifying offers before you pay",
+    "summary": "An investment scam checker helps you assess an offer before handing over money or personal information. Learn how to verify the person, platform, payment instructions and withdrawal terms independently, recognize warning signs and respond if you have already been targeted.",
+    "category": "Investment & crypto",
+    "red_flags": [],
+    "what_to_do": [],
+    "source": "Bitdefender Scam Alerts",
+    "source_url": "https://www.bitdefender.com/en-us/blog/hotforsecurity/investment-scam-checker",
+    "published": "2026-12-22T10:32:06+00:00",
+    "added": "2026-12-22T16:43:24.071438+00:00"
+  },
+  {
     "id": "c529b7d71ebbf889",
     "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
     "summary": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader of the cybercrime gang faced murder-for-hire charges in a Netherlands court today, where he was accused of plotting to kill one of the French suspects and a security researcher at…",
