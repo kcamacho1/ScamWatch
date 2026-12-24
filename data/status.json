@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-24T01:25:59.813668+00:00",
+  "last_run": "2026-12-24T10:14:37.692195+00:00",
   "added": 0,
   "skipped_not_scams": 0,
   "errors": 0,
@@ -23,7 +23,7 @@
     {
       "name": "CFPB",
       "ok": false,
-      "error": "HTTPSConnectionPool(host='www.consumerfinance.gov', port=443): Read timed out. (read timeout=30)"
+      "error": "feed returned no entries"
     },
     {
       "name": "Bitdefender Scam Alerts",
